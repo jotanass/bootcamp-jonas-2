@@ -1,0 +1,310 @@
+/* Fonte */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  background-color: #111;
+  color: #eee;
+  font-family: 'Poppins', sans-serif; 
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Menu */
+.menu {
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px; 
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
+    z-index: 1000;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu ul li a {
+    color: #ffffff;
+    font-size: 18px;
+    text-decoration: none;
+    transition: color 0.3s;
+    padding: 15px;
+}
+
+.menu ul li a:hover {
+    color: #bad7fa;
+}
+
+.logo {
+    width: 120px;
+}
+
+/* Imagem Bootcamp */
+.bootcamp-img {
+  
+  margin: 0 auto 20px auto;
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* Boas Vindas */
+.bem-vindo {
+  font-size: 22px;
+  color: white;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 
+    0 0 5px skyblue,
+    0 0 10px skyblue,
+    0 0 20px aliceblue,
+    0 0 40px aliceblue;
+}
+
+/* Bootcamp */
+#bootcamp {
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom: 2px solid #444;
+}
+
+#bootcamp h1 {
+  font-size: 18px;
+  color: lavenderblush;
+  font-family: 'Press Start 2P', cursive;
+}
+
+#bootcamp p {
+  font-size: 14px;
+  color: #ccc;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+  font-family: 'Poppins', sans-serif; /* Texto limpo */
+}
+
+/* Cards */
+.card {
+  background-color: #2A2A2A;
+  padding: 24px;
+  border-radius: 8px;
+  margin: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,212,255,0.25);
+}
+.card h3 { color: #00D4FF; }
+
+.cards .card:nth-child(2) {
+  background-color: #1f3d1f; 
+  border: 1px solid #2ecc71;
+}
+
+.cards .card:nth-child(2) h3 {
+  color: #2ecc71;
+}
+
+/* Sobre */
+#sobre {
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom: 2px dashed #444;
+}
+
+#sobre h2 {
+  font-size: 16px;
+  color: #ff5555;
+  margin-bottom: 20px;
+  font-family: 'Press Start 2P', cursive;
+}
+
+#sobre p {
+  font-size: 13px;
+  color: #ddd;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Seção de Explicação */
+.tcg_2 {
+    padding: 50px 20px; 
+    text-align: center; 
+}
+
+.tcg_2 h2 {
+    font-size: 32px; 
+    margin-bottom: 40px;
+    color: #ffffff; 
+}
+
+.tcg_2 {
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 20px; 
+}
+
+.tcg {
+    background-color: #eaeaea; 
+    width: 360px; 
+    border-radius: 10px; 
+    padding: 20px;
+    text-align: center; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease-in-out; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+}
+
+.tcg img {
+    width: 100%;
+    height: auto; 
+    object-fit: cover; 
+    border-radius: 8px; 
+}
+
+.tcg h3 {
+    margin-top: 15px; 
+    font-size: 22px; 
+    color: #0c0d0d; 
+    font-weight: bold; 
+}
+
+.tcg p {
+    font-size: 14px; 
+    color: #333; 
+    margin: 15px 0;
+}
+
+/* Inscrição */
+#inscricao {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+#inscricao h2 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #00ccff;
+  font-family: 'Press Start 2P', cursive;
+}
+
+#inscricao input,
+#inscricao select {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  background-color: #222;
+  border: 2px solid #555;
+  color: #eee;
+  font-family: 'Poppins', sans-serif; 
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+#btn-inscricao {
+  margin-top: 15px;
+  background-color: #00ccff;
+  color: #111;
+  padding: 10px 18px;
+  font-size: 12px;
+  font-family: 'Press Start 2P', cursive;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#btn-inscricao:hover {
+  background-color: #ff5555;
+  color: #fff;
+}
+
+
+/* Container geral */
+#areas {
+  text-align: center;
+}
+/* Carrossel */
+.carousel { position: relative; overflow: hidden; max-width: 900px; margin: auto; }
+.carousel-track { display: flex; transition: transform 0.5s ease-in-out; }
+.carousel-item { min-width: 100%; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; align-items: center; }
+.curso-img { width: 100%; height: 200px; object-fit: cover; display: block; }
+.curso-texto { padding: 20px; color: #fff; }
+
+/* Diferentes cores */
+.carousel-item.ads { background: linear-gradient(135deg, #007bff, #00d4ff); }
+.carousel-item.cc { background: linear-gradient(135deg, #6a11cb, #2575fc); }
+.carousel-item.ia { background: linear-gradient(135deg, #ff4e50, #f9d423); }
+.carousel-item.cyber { background: linear-gradient(135deg, #11998e, #38ef7d); }
+
+/* Botões */
+.carousel-buttons {
+  position: absolute; top: 50%; left: 0; right: 0;
+  display: flex; justify-content: space-between;
+  transform: translateY(-50%); padding: 0 10px;
+}
+.carousel-buttons button { background: rgba(0,0,0,0.5); 
+  border: none; 
+  border-radius: 50%; padding: 10px; cursor: pointer; transition: transform 0.3s, background 0.3s; }
+  .carousel-buttons button:hover { background: rgba(0,212,255,0.6); transform: scale(1.2); }
+  .seta { width: 30px; height: 30px; }
+/* Repositório */
+#repositorio {
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 2px solid #444;
+}
+
+#repositorio h2 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #39ff14;
+  font-family: 'Press Start 2P', cursive;
+}
+
+#repositorio ul {
+  list-style: none;
+  padding: 0;
+}
+
+#repositorio ul li {
+  margin: 10px 0;
+}
+
+#repositorio a {
+  display: inline-block;
+  color: #eee;
+  text-decoration: none;
+  font-size: 12px;
+  border: 1px solid #555;
+  padding: 6px 10px;
+  transition: 0.2s;
+  font-family: 'Press Start 2P', cursive;
+}
+
+#repositorio a:hover {
+  background-color: steelblue;
+  color: #111;
+}
+
+/* Rodapé */
+footer {
+  background-color: #010d1f39; 
+  color: #fff; 
+  padding: 25px; 
+  text-align: center; 
+  font-size: 15px; 
+}
